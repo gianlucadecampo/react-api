@@ -1,5 +1,9 @@
+import RecipeViewer from '../ui/RecipeViewer'
+
 export default function Main() {
     return (
-        <div>Main</div>
+        <>
+            <RecipeViewer />
+        </>
     )
 }
